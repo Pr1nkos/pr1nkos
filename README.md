@@ -1,58 +1,26 @@
-<h1 align="center">Hi 👋, I'm Serafim</h1>
-<h3 align="center">A passionate Java Developer from Saint Petersburg</h3>
+# Serafim · Java Backend & Application Security
 
-<p align="center">
-  <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/header/header.gif" alt="banner">
-</p>
+I build Spring Boot services with explicit access rules, transactional updates and tests that check who can read or change data.
 
-<img align="center" alt="Pr1nkos Github Stats" src="https://github-stats-git-main-pr1nkos-projects.vercel.app/api?username=Pr1nkos&show_icons=true&hide_border=true" />
+## SecureTrack · AppSec workflow
 
-- 🔭 I’m currently working on DigitalCabinet
-- 🌱 I’m currently learning **Spring Boot, Microservices**
-- 👯 I’m looking to collaborate on **Business sector**
-- 💬 Ask me about **Java, Spring**
-- 📫 How to reach me **prinkos1@gmail.com**
-- ⚡ Fun fact **I love coffee and coding!**
-<h3 align="left">My projects:</h3>
-1. 🎓 DigitalCabinet (WIP, private repository)
-<details>
-  <summary>More</summary>
-    <h4>Description:</h4>
-    Student or Instructor Dashboard for the Digital Faculty with Registration, Course Enrollment (for students), and Progress Tracking (for staff) with Exportable Report Data in a Convenient Table Format. Administrators Can Create and Edit Courses. In-App Messaging and Integration with Other Services Such as Assessment Will Be Added.
-    <h4>Technologies:</h4>
-    Java, Spring Boot, PostgreSQL, Docker, JavaScript, React, RESTful 
-</details>
-2. 🚗<a href="https://github.com/Pr1nkos/AutoCatalogSystem">AutoCatalogSystem</a>
-<details>
-  <summary>More</summary>
-    <h4>Description:</h4>
-    This web application is a car dealership where you can view, add and delete cars.
-    <h4>Technologies:</h4>
-    Java, Servlets, Hibernate, PostgreSQL, Thymeleaf, JavaScript, Liquibase
-</details>
-3. 🌴<a href="https://github.com/Pr1nkos/island-simulation">Island Simulation Application</a>
-<details>
-  <summary>More</summary>
-    <h4>Description:</h4>
-This project is a comprehensive island simulation application developed using Spring Boot. It simulates an ecosystem where animals and plants interact based on predefined behaviors and environmental factors.
-    <h4>Technologies:</h4>
-    Java, Spring Boot, PostgreSQL, Docker, Docker compose, MVC, JavaScript
-</details>
-4. 🔐<a href="https://github.com/Pr1nkos/CryptographerGUI">CryptographerGUI</a>
-<details>
-  <summary>More</summary>
-    <h4>Description:</h4>
-    The first module project within JavaRush University for encrypting and decrypting text files using the Caesar cipher method.
-    <h4>Technologies:</h4>
-    Java, Multithreading
-</details>
+A private MVP for tracking security findings from assignment to independent review. A developer submits a fix, a second person reviews it, and both decisions appear in the finding’s history.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.java.com" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/java-logo-svgrepo-com.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://spring.io/" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/spring-svgrepo-com.svg" alt="spring" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/docker-svgrepo-com.svg" alt="docker" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/git-merge-svgrepo-com.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://hibernate.org" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/hibernate-svgrepo-com.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://react.dev" target="_blank"> <img src="https://github.com/Pr1nkos/pr1nkos/blob/master/icons/react-svgrepo-com.svg" alt="git" width="40" height="40"/></a>
-</p>
+- **Identity and isolation** — Keycloak, OpenID Connect and PKCE. The Java API checks the JWT issuer and audience and scopes queries to the organization in the signed token.
+- **Consistency** — PostgreSQL transactions keep state changes and audit events together. Revision checks prevent two developers from claiming the same finding.
+- **Verification** — Spring Security and MockMvc tests cover cross-organization access, conflicting updates and self-approval. A Playwright test exercises the Vue client with three accounts across two organizations.
+
+## Public code
+
+| Project | Engineering focus | Stack |
+| --- | --- | --- |
+| [Breakfix Shop](https://github.com/Pr1nkos/breakfix-shop) | Local security training lab with paired examples of application behavior and fixes | Java 21, Spring Boot, Maven |
+| [Island Simulation](https://github.com/Pr1nkos/island-simulation) | Configurable ecosystem simulation with scheduled jobs and a web interface | Java 21, Spring Boot, Gradle |
+| [Large-file processing](https://github.com/Pr1nkos/analyzeTextFromGZ) | Concurrent processing of large compressed text inputs | Java 21, Gradle |
+| [Auto Catalog](https://github.com/Pr1nkos/AutoCatalogSystem) | Web application with persistent storage and schema changes | Jakarta Servlet, Hibernate, Liquibase, PostgreSQL |
+
+## Technical focus
+
+**Backend** · Java 21 · Spring Boot · Spring Security · REST · JDBC · JPA / Hibernate<br>
+**Data and identity** · PostgreSQL · Liquibase · Keycloak · OAuth 2.0 · OpenID Connect<br>
+**Testing and delivery** · JUnit · MockMvc · Playwright · Gradle · Maven · Docker Compose
