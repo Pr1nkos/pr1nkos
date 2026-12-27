@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="196" viewBox="0 0 1040 196" role="img" aria-labelledby="name">
+<title id="name">Serafim Kosach — Java Backend &amp; Application Security</title>
+<rect width="1040" height="196" rx="18" fill="#102739"/>
+<g fill="none" stroke="#25536a" stroke-width="2">
+<path d="M624 38h68l60 60h89l60-60h139M624 158h68l60-60M841 98l60 60h139M690 0l38 38h75l60 60h177M690 196l38-38h75l60-60"/>
+<path stroke="#59dbbe" stroke-width="3" d="M665 98h86l60-60h64l60 60h105"/>
+<path stroke="#78b3ef" stroke-width="3" d="M751 98l60 60h64l60-60"/>
+</g>
+<g fill="#102739" stroke="#59dbbe" stroke-width="4">
+<circle cx="665" cy="98" r="6"/><circle cx="751" cy="98" r="9"/><circle cx="843" cy="38" r="7"/><circle cx="843" cy="158" r="7" stroke="#78b3ef"/><circle cx="935" cy="98" r="9"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44" y="92" font-size="54" font-weight="700" fill="#f3f8fc">Serafim Kosach</text>
+<text x="46" y="141" font-size="29" fill="#78e4ce">Java Backend &amp; Application Security</text>
+</g></svg>
